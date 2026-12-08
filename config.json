@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "sbimochan/ticket-link-appender",
+    "synced_tag": "v1.16",
+    "synced_commit": "01b7d74a86d8d5898e2accb1002a71cdcda9b591",
+    "archived": false
+  }
+}
